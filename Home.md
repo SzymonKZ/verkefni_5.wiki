@@ -21,3 +21,6 @@ Snúningsvægi (e. torque) er kraftur sem virkar á hlutu og snýr honum í hrin
 5.8
 1. 0.1nm
 2. 10000 RPM
+
+5.11
+Eins og sést á myndinni er straumur og togálag í réttu hlutfalli. Meira togálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straum dregur hann.
