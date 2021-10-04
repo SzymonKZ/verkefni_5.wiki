@@ -10,6 +10,9 @@
 1. Munurinn á rafhlöðu og þétti er sá að í rafhlöðu myndast kraftur með efnahvörfum en í rafþétti er hleðslan geymd á rafsviði. Rafhlaða getur skilað miklu meiri orku í lengri tíma en rafþétti. Rafþétti getur samt jafnvel með miklu minni orkugeymslu losað töluvert meiri orku veldishraða hraðar en rafhlaða.
 2. Munurinn á milli non-polarized og polarized er hversu mikilli spennu rafþéttirnir geta haldið. Einnig hafa polarized jákvæða leiðslu sem þarf að tengja við rafmagn og neikvæða leiðslu sem þarf að tengjast jörðu. Non-polarized þéttir geta verið tengdir hvernig sem er.
 
+5.4:
+1. 
+
 5.5:
 1. Magn af straum sem mótor dregur þegar hann er stöðvaður.
 2. Magn straumsins sem mótor dregur þegar hann er undir álagi.
