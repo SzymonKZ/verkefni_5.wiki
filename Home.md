@@ -11,7 +11,7 @@
 2. Munurinn á milli non-polarized og polarized er hversu mikilli spennu rafþéttirnir geta haldið. Einnig hafa polarized jákvæða leiðslu sem þarf að tengja við rafmagn og neikvæða leiðslu sem þarf að tengjast jörðu. Non-polarized þéttir geta verið tengdir hvernig sem er.
 
 5.4:
-1. https://github.com/SzymonKZ/verkefni_5/blob/main/20211004_141150.mp4
+1. https://youtu.be/4il3yv55xCY
 
 5.5:
 1. Magn af straum sem mótor dregur þegar hann er stöðvaður.
