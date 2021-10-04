@@ -25,7 +25,7 @@
 Snúningsvægi (e. torque) er kraftur sem virkar á hlutu og snýr honum í hring. Þegar snúningsvægi virkar t.d. á hjól býr það til línulegan kraft við brún þess. Snúningsvægi er mæld í einingum krafts*lengd svo sem Inch-Pounds of Newton-Meters.
 
 5.8
-0,1*9,8*0,5 sem er 0.49N
+0,1 * 9,8 * 0,5 sem er 0.49N
 
 5.9
 Taliukerfið lyftir 20KG
