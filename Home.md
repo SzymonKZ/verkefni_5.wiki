@@ -31,8 +31,8 @@
 1. Taliukerfið lyftir 20KG
 
 5.10:
-1. 0.1NM
-2. 10000 RPM
+1. 25 NM
+2. 40 RPM
 
 5.11:
 1. Eins og sést á myndinni er straumur og togálag í réttu hlutfalli. Meira togálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straum dregur hann.
