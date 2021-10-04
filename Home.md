@@ -22,17 +22,17 @@
 5.2mm
 
 5.7:
-Snúningsvægi (e. torque) er kraftur sem virkar á hlutu og snýr honum í hring. Þegar snúningsvægi virkar t.d. á hjól býr það til línulegan kraft við brún þess. Snúningsvægi er mæld í einingum krafts*lengd svo sem Inch-Pounds of Newton-Meters.
+1. Snúningsvægi (e. torque) er kraftur sem virkar á hlutu og snýr honum í hring. Þegar snúningsvægi virkar t.d. á hjól býr það til línulegan kraft við brún þess. Snúningsvægi er mæld í einingum krafts*lengd svo sem Inch-Pounds of Newton-Meters.
 
 5.8:
-0,1 * 9,8 * 0,5 sem er 0.49N
+1. 0,1 * 9,8 * 0,5 sem er 0.49N
 
 5.9:
-Taliukerfið lyftir 20KG
+1. Taliukerfið lyftir 20KG
 
 5.10:
 1. 0.1NM
 2. 10000 RPM
 
 5.11:
-Eins og sést á myndinni er straumur og togálag í réttu hlutfalli. Meira togálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straum dregur hann.
+1. Eins og sést á myndinni er straumur og togálag í réttu hlutfalli. Meira togálag þýðir meiri straumdráttur en straumur og snúningshraði er öfugur. Því hraðar sem mótorinn snýst, því minni straum dregur hann.
